@@ -2,6 +2,8 @@
 
 Intended highlighting. Use to test future changes.
 
+![Highlight example](https://github.com/JuliaEditorSupport/Julia-sublime/blob/master/highlight-example.png)
+
 ```
 # Function call
 β!(), !β()
@@ -22,5 +24,3 @@ x::A{B,C{D,E},F{G,H{I,J{K,L{M}},N}}}
 # Transpose
 a', β.'', f()', (a)', [1,2]'
 ```
-
-![Highlight example](https://github.com/JuliaEditorSupport/Julia-sublime/blob/master/highlight-example.png)
