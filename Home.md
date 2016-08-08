@@ -12,7 +12,7 @@ my_fun(x) = x
 ⊗(a, b) = kron(a, b)
 # Infix operators
 a⊗b, a⊕β()
-# Symbols, rangesd
+# Symbols
 :a, :β, :+, :⊗, :⊗^a, :a!
 :(long quoted thing)
 # Ranges
