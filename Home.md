@@ -1,3 +1,5 @@
+_Notes on maintaining the repo_
+
 **Table of contents**
 
 - [Tests](#tests)
