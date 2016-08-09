@@ -31,6 +31,8 @@ f(x::Foo, ::Bar{1, 2})
 x::A{B,C{D,E},F{G,H{I,J{K,L{M}},N}}}
 # Transposes
 a', β.'', f()', (a)', [1,2]'
+# More
+(+){N}(index1::CartesianIndex{N}, index2::CartesianIndex{N}) = CartesianIndex{N}(map(+, index1.I, index2.I))
 ```
 
 <a name="infix"/>
