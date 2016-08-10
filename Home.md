@@ -29,6 +29,9 @@ a:b, β:f(), 1:a, 1.:a
 f(x::Foo, ::Bar{1, 2})
 # Nested types
 x::A{B,C{D,E},F{G,H{I,J{K,L{M}},N}}}
+# Modules
+myvar::MyModule.MyType
+MyModule.myfunc(x)
 # Transposes
 a', β.'', f()', (a)', [1,2]'
 # More
